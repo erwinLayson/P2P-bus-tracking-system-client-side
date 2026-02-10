@@ -1,4 +1,4 @@
-import { BrowserRouter as Router, Routes, Route, useLocation } from "react-router-dom"
+import { HashRouter as Router, Routes, Route, useLocation } from "react-router-dom"
 
 // Context Providers
 import { SocketProvider, DriverAuthProvider, AdminAuthProvider, ThemeProvider, ToastProvider } from "./context"
